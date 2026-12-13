@@ -2,7 +2,7 @@
   ============================================================
   ELENCO FOTO — GENERATO AUTOMATICAMENTE DA CLOUDINARY, NON MODIFICARE A MANO
   ============================================================
-  Generato il: 22/11/2026, 13:51:13
+  Generato il: 13/12/2026, 18:36:14
   Analisi firma: 2
   ============================================================
 */
@@ -240,6 +240,24 @@ const PHOTOS = [
   { src: "https://res.cloudinary.com/mzvooisd/image/upload/v1786317023/9F3A5352.webp", category: "matrimoni", displayName: "Marika & Federico - 5", title: "Marika & Federico - 5", description: "", alt: "Marika & Federico - 5", signatureColor: "white" },
   { src: "https://res.cloudinary.com/mzvooisd/image/upload/v1786317023/9F3A5357.webp", category: "matrimoni", displayName: "Marika & Federico - 4", title: "Marika & Federico - 4", description: "", alt: "Marika & Federico - 4", signatureColor: "white" },
   { src: "https://res.cloudinary.com/mzvooisd/image/upload/v1786317025/9F3A5368.webp", category: "matrimoni", displayName: "Marika & Federico - 2", title: "Marika & Federico - 2", description: "", alt: "Marika & Federico - 2", signatureColor: "white" },
+  { src: "https://res.cloudinary.com/mzvooisd/image/upload/v1797095185/9F3A6258.webp", category: "feste-private", displayName: "18 Giulio - 13", title: "18 Giulio - 13", description: "", alt: "18 Giulio - 13", signatureColor: "white" },
+  { src: "https://res.cloudinary.com/mzvooisd/image/upload/v1797095127/9F3A6266.webp", category: "feste-private", displayName: "18 Giulio - 9", title: "18 Giulio - 9", description: "", alt: "18 Giulio - 9", signatureColor: "white" },
+  { src: "https://res.cloudinary.com/mzvooisd/image/upload/v1797095124/9F3A6273.webp", category: "feste-private", displayName: "18 Giulio - 10", title: "18 Giulio - 10", description: "", alt: "18 Giulio - 10", signatureColor: "white" },
+  { src: "https://res.cloudinary.com/mzvooisd/image/upload/v1797095175/9F3A6275.webp", category: "feste-private", displayName: "18 Giulio - 5", title: "18 Giulio - 5", description: "", alt: "18 Giulio - 5", signatureColor: "black" },
+  { src: "https://res.cloudinary.com/mzvooisd/image/upload/v1797095186/9F3A6287.webp", category: "feste-private", displayName: "18 Giulio - 2", title: "18 Giulio - 2", description: "", alt: "18 Giulio - 2", signatureColor: "black" },
+  { src: "https://res.cloudinary.com/mzvooisd/image/upload/v1797095121/9F3A6291.webp", category: "feste-private", displayName: "18 Giulio - 11", title: "18 Giulio - 11", description: "", alt: "18 Giulio - 11", signatureColor: "black" },
+  { src: "https://res.cloudinary.com/mzvooisd/image/upload/v1797095141/9F3A6301.webp", category: "feste-private", displayName: "18 Giulio - 15", title: "18 Giulio - 15", description: "", alt: "18 Giulio - 15", signatureColor: "white" },
+  { src: "https://res.cloudinary.com/mzvooisd/image/upload/v1797095120/9F3A6303.webp", category: "feste-private", displayName: "18 Giulio - 18", title: "18 Giulio - 18", description: "", alt: "18 Giulio - 18", signatureColor: "white" },
+  { src: "https://res.cloudinary.com/mzvooisd/image/upload/v1797095196/9F3A6308.webp", category: "feste-private", displayName: "18 Giulio - 12", title: "18 Giulio - 12", description: "", alt: "18 Giulio - 12", signatureColor: "white" },
+  { src: "https://res.cloudinary.com/mzvooisd/image/upload/v1797095138/9F3A6311.webp", category: "feste-private", displayName: "18 Giulio - 8", title: "18 Giulio - 8", description: "", alt: "18 Giulio - 8", signatureColor: "white" },
+  { src: "https://res.cloudinary.com/mzvooisd/image/upload/v1797095133/9F3A6312.webp", category: "feste-private", displayName: "18 Giulio - 17", title: "18 Giulio - 17", description: "", alt: "18 Giulio - 17", signatureColor: "white" },
+  { src: "https://res.cloudinary.com/mzvooisd/image/upload/v1797095185/9F3A6315.webp", category: "feste-private", displayName: "18 Giulio - 3", title: "18 Giulio - 3", description: "", alt: "18 Giulio - 3", signatureColor: "black" },
+  { src: "https://res.cloudinary.com/mzvooisd/image/upload/v1797095178/9F3A6318.webp", category: "feste-private", displayName: "18 Giulio - 4", title: "18 Giulio - 4", description: "", alt: "18 Giulio - 4", signatureColor: "white" },
+  { src: "https://res.cloudinary.com/mzvooisd/image/upload/v1797095198/9F3A6333.webp", category: "feste-private", displayName: "18 Giulio - 1", title: "18 Giulio - 1", description: "", alt: "18 Giulio - 1", signatureColor: "white" },
+  { src: "https://res.cloudinary.com/mzvooisd/image/upload/v1797095141/9F3A6334.webp", category: "feste-private", displayName: "18 Giulio - 6", title: "18 Giulio - 6", description: "", alt: "18 Giulio - 6", signatureColor: "white" },
+  { src: "https://res.cloudinary.com/mzvooisd/image/upload/v1797095181/9F3A6336.webp", category: "feste-private", displayName: "18 Giulio - 14", title: "18 Giulio - 14", description: "", alt: "18 Giulio - 14", signatureColor: "black" },
+  { src: "https://res.cloudinary.com/mzvooisd/image/upload/v1797095141/9F3A6339.webp", category: "feste-private", displayName: "18 Giulio - 16", title: "18 Giulio - 16", description: "", alt: "18 Giulio - 16", signatureColor: "black" },
+  { src: "https://res.cloudinary.com/mzvooisd/image/upload/v1797095139/9F3A6347.webp", category: "feste-private", displayName: "18 Giulio - 7", title: "18 Giulio - 7", description: "", alt: "18 Giulio - 7", signatureColor: "white" },
   { src: "https://res.cloudinary.com/mzvooisd/image/upload/v1794298117/18_Michelle_2026_-_1.webp", category: "feste-private", displayName: "18 Michelle 2026 - 1", title: "18 Michelle 2026 - 1", description: "", alt: "18 Michelle 2026 - 1", signatureColor: "white" },
   { src: "https://res.cloudinary.com/mzvooisd/image/upload/v1794298124/18_Michelle_2026_-_2.webp", category: "feste-private", displayName: "18 Michelle 2026 - 2", title: "18 Michelle 2026 - 2", description: "", alt: "18 Michelle 2026 - 2", signatureColor: "black" },
   { src: "https://res.cloudinary.com/mzvooisd/image/upload/v1794298166/18_Michelle_2026_-_3.webp", category: "feste-private", displayName: "18 Michelle 2026 - 3", title: "18 Michelle 2026 - 3", description: "", alt: "18 Michelle 2026 - 3", signatureColor: "white" },
