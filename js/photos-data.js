@@ -2,7 +2,7 @@
   ============================================================
   ELENCO FOTO — GENERATO AUTOMATICAMENTE DA CLOUDINARY, NON MODIFICARE A MANO
   ============================================================
-  Generato il: 14/12/2026, 15:08:43
+  Generato il: 14/12/2026, 19:22:54
   Analisi firma: 2
   ============================================================
 */
@@ -430,5 +430,6 @@ const PHOTOS = [
   { src: "https://res.cloudinary.com/mzvooisd/image/upload/v1786316880/La-scalata.webp", category: "art", displayName: "La scalata", title: "La scalata", description: "", alt: "La scalata", signatureColor: "white" },
   { src: "https://res.cloudinary.com/mzvooisd/image/upload/v1786316882/Nuovo_inizio.webp", category: "art", displayName: "Nuovo inizio", title: "Nuovo inizio", description: "", alt: "Nuovo inizio", signatureColor: "black" },
   { src: "https://res.cloudinary.com/mzvooisd/image/upload/v1786316888/Over_the_rainbow.webp", category: "art", displayName: "Over the rainbow", title: "Over the rainbow", description: "", alt: "Over the rainbow", signatureColor: "white" },
+  { src: "https://res.cloudinary.com/mzvooisd/image/upload/v1797272519/Shattered.webp", category: "art", displayName: "Shattered", title: "Shattered", description: "", alt: "Shattered", signatureColor: "white" },
   { src: "https://res.cloudinary.com/mzvooisd/image/upload/v1786316884/Spiraglio.webp", category: "art", displayName: "Spiraglio", title: "Spiraglio", description: "", alt: "Spiraglio", signatureColor: "white" },
 ];
