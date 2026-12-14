@@ -2,7 +2,7 @@
   ============================================================
   ELENCO FOTO — GENERATO AUTOMATICAMENTE DA CLOUDINARY, NON MODIFICARE A MANO
   ============================================================
-  Generato il: 14/12/2026, 19:22:54
+  Generato il: 15/12/2026, 00:20:31
   Analisi firma: 2
   ============================================================
 */
@@ -289,6 +289,7 @@ const PHOTOS = [
   { src: "https://res.cloudinary.com/mzvooisd/image/upload/v1786316799/9F3A1205.webp", category: "ritratti", displayName: "Generazioni - 3", title: "Generazioni - 3", description: "", alt: "Generazioni - 3", signatureColor: "white" },
   { src: "https://res.cloudinary.com/mzvooisd/image/upload/v1786316803/9F3A1717-2.webp", category: "ritratti", displayName: "You're next", title: "You're next", description: "", alt: "You're next", signatureColor: "white" },
   { src: "https://res.cloudinary.com/mzvooisd/image/upload/v1786316795/9F3A2593.webp", category: "ritratti", displayName: "Lady", title: "Lady", description: "", alt: "Lady", signatureColor: "white" },
+  { src: "https://res.cloudinary.com/mzvooisd/image/upload/v1786316794/9F3A3185-7_2.webp", category: "ritratti", displayName: "Lost", title: "Lost", description: "", alt: "Lost", signatureColor: "white" },
   { src: "https://res.cloudinary.com/mzvooisd/image/upload/v1786316789/9F3A3195_2.webp", category: "ritratti", displayName: "Wonder", title: "Wonder", description: "", alt: "Wonder", signatureColor: "white" },
   { src: "https://res.cloudinary.com/mzvooisd/image/upload/v1790157945/9F3A4634-3.webp", category: "ritratti", displayName: "Wayfarer", title: "Wayfarer", description: "", alt: "Wayfarer", signatureColor: "white" },
   { src: "https://res.cloudinary.com/mzvooisd/image/upload/v1786316799/9F3A4870_edited_B_W.webp", category: "ritratti", displayName: "Generazioni - 2", title: "Generazioni - 2", description: "", alt: "Generazioni - 2", signatureColor: "white" },
@@ -296,6 +297,7 @@ const PHOTOS = [
   { src: "https://res.cloudinary.com/mzvooisd/image/upload/v1786316820/9F3A6650_edited.webp", category: "ritratti", displayName: "In Love", title: "In Love", description: "", alt: "In Love", signatureColor: "white" },
   { src: "https://res.cloudinary.com/mzvooisd/image/upload/v1786316876/Generazioni.webp", category: "ritratti", displayName: "Generazioni - 1", title: "Generazioni - 1", description: "", alt: "Generazioni - 1", signatureColor: "white" },
   { src: "https://res.cloudinary.com/mzvooisd/image/upload/v1797256959/Hiker.webp", category: "ritratti", displayName: "Hiker", title: "Hiker", description: "", alt: "Hiker", signatureColor: "black" },
+  { src: "https://res.cloudinary.com/mzvooisd/image/upload/v1786316878/IMG_20251231_172823_444.webp", category: "ritratti", displayName: "Adventure", title: "Adventure", description: "", alt: "Adventure", signatureColor: "white" },
   { src: "https://res.cloudinary.com/mzvooisd/image/upload/v1786316878/IMG_20260123_201110_937.webp", category: "ritratti", displayName: "Locked", title: "Locked", description: "", alt: "Locked", signatureColor: "white" },
   { src: "https://res.cloudinary.com/mzvooisd/image/upload/v1786316879/IMG_20260718_210019_798.webp", category: "ritratti", displayName: "English Man", title: "English Man", description: "", alt: "English Man", signatureColor: "black" },
   { src: "https://res.cloudinary.com/mzvooisd/image/upload/v1797256959/Surprise_Shot.webp", category: "ritratti", displayName: "Surprise Shot", title: "Surprise Shot", description: "", alt: "Surprise Shot", signatureColor: "black" },
@@ -406,7 +408,6 @@ const PHOTOS = [
   { src: "https://res.cloudinary.com/mzvooisd/image/upload/v1786316834/9F3A2587.webp", category: "art", displayName: "Bee - 2", title: "Bee - 2", description: "", alt: "Bee - 2", signatureColor: "black" },
   { src: "https://res.cloudinary.com/mzvooisd/image/upload/v1786316848/9F3A2668.webp", category: "art", displayName: "Bee - 1", title: "Bee - 1", description: "", alt: "Bee - 1", signatureColor: "white" },
   { src: "https://res.cloudinary.com/mzvooisd/image/upload/v1786316832/9F3A2669.webp", category: "art", displayName: "Bee - 3", title: "Bee - 3", description: "", alt: "Bee - 3", signatureColor: "white" },
-  { src: "https://res.cloudinary.com/mzvooisd/image/upload/v1786316794/9F3A3185-7_2.webp", category: "art", displayName: "Lost", title: "Lost", description: "", alt: "Lost", signatureColor: "white" },
   { src: "https://res.cloudinary.com/mzvooisd/image/upload/v1786316799/9F3A3193.webp", category: "art", displayName: "Infection", title: "Infection", description: "", alt: "Infection", signatureColor: "white" },
   { src: "https://res.cloudinary.com/mzvooisd/image/upload/v1786316814/9F3A7074.webp", category: "art", displayName: "Lantern", title: "Lantern", description: "", alt: "Lantern", signatureColor: "white" },
   { src: "https://res.cloudinary.com/mzvooisd/image/upload/v1786316849/9F3A7914.webp", category: "art", displayName: "Waves", title: "Waves", description: "", alt: "Waves", signatureColor: "black" },
@@ -417,7 +418,6 @@ const PHOTOS = [
   { src: "https://res.cloudinary.com/mzvooisd/image/upload/v1786316872/IMG_0181_edited.webp", category: "art", displayName: "Sunset Villa", title: "Sunset Villa", description: "", alt: "Sunset Villa", signatureColor: "white" },
   { src: "https://res.cloudinary.com/mzvooisd/image/upload/v1786316876/IMG_20250716_152702_746.webp", category: "art", displayName: "Flower", title: "Flower", description: "", alt: "Flower", signatureColor: "black" },
   { src: "https://res.cloudinary.com/mzvooisd/image/upload/v1786316877/IMG_20251111_192339_357.webp", category: "art", displayName: "Shine", title: "Shine", description: "", alt: "Shine", signatureColor: "white" },
-  { src: "https://res.cloudinary.com/mzvooisd/image/upload/v1786316878/IMG_20251231_172823_444.webp", category: "art", displayName: "Adventure", title: "Adventure", description: "", alt: "Adventure", signatureColor: "white" },
   { src: "https://res.cloudinary.com/mzvooisd/image/upload/v1786316878/IMG_20251231_180954_796.webp", category: "art", displayName: "Festive Streets", title: "Festive Streets", description: "", alt: "Festive Streets", signatureColor: "white" },
   { src: "https://res.cloudinary.com/mzvooisd/image/upload/v1786316878/IMG_20251231_212335_727.webp", category: "art", displayName: "Socialize", title: "Socialize", description: "", alt: "Socialize", signatureColor: "black" },
   { src: "https://res.cloudinary.com/mzvooisd/image/upload/v1786316878/IMG_20260124_234701_694.webp", category: "art", displayName: "Thinker", title: "Thinker", description: "", alt: "Thinker", signatureColor: "white" },
