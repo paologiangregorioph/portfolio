@@ -2,7 +2,7 @@
   ============================================================
   ELENCO FOTO — GENERATO AUTOMATICAMENTE DA CLOUDINARY, NON MODIFICARE A MANO
   ============================================================
-  Generato il: 15/12/2026, 00:20:31
+  Generato il: 15/12/2026, 11:18:37
   Analisi firma: 2
   ============================================================
 */
@@ -295,6 +295,7 @@ const PHOTOS = [
   { src: "https://res.cloudinary.com/mzvooisd/image/upload/v1786316799/9F3A4870_edited_B_W.webp", category: "ritratti", displayName: "Generazioni - 2", title: "Generazioni - 2", description: "", alt: "Generazioni - 2", signatureColor: "white" },
   { src: "https://res.cloudinary.com/mzvooisd/image/upload/v1791181356/9F3A5045.webp", category: "ritratti", displayName: "Generazioni - 4", title: "Generazioni - 4", description: "", alt: "Generazioni - 4", signatureColor: "white" },
   { src: "https://res.cloudinary.com/mzvooisd/image/upload/v1786316820/9F3A6650_edited.webp", category: "ritratti", displayName: "In Love", title: "In Love", description: "", alt: "In Love", signatureColor: "white" },
+  { src: "https://res.cloudinary.com/mzvooisd/image/upload/v1797329859/Clouded.jpg", category: "ritratti", displayName: "Clouded", title: "Clouded", description: "", alt: "Clouded", signatureColor: "white" },
   { src: "https://res.cloudinary.com/mzvooisd/image/upload/v1786316876/Generazioni.webp", category: "ritratti", displayName: "Generazioni - 1", title: "Generazioni - 1", description: "", alt: "Generazioni - 1", signatureColor: "white" },
   { src: "https://res.cloudinary.com/mzvooisd/image/upload/v1797256959/Hiker.webp", category: "ritratti", displayName: "Hiker", title: "Hiker", description: "", alt: "Hiker", signatureColor: "black" },
   { src: "https://res.cloudinary.com/mzvooisd/image/upload/v1786316878/IMG_20251231_172823_444.webp", category: "ritratti", displayName: "Adventure", title: "Adventure", description: "", alt: "Adventure", signatureColor: "white" },
