@@ -2,7 +2,7 @@
   ============================================================
   ELENCO FOTO — GENERATO AUTOMATICAMENTE DA CLOUDINARY, NON MODIFICARE A MANO
   ============================================================
-  Generato il: 16/12/2026, 09:09:32
+  Generato il: 16/12/2026, 09:19:26
   Analisi firma: 2
   ============================================================
 */
@@ -291,7 +291,6 @@ const PHOTOS = [
   { src: "https://res.cloudinary.com/mzvooisd/image/upload/v1786316795/9F3A2593.webp", category: "ritratti", displayName: "Lady", title: "Lady", description: "", alt: "Lady", signatureColor: "white" },
   { src: "https://res.cloudinary.com/mzvooisd/image/upload/v1786316794/9F3A3185-7_2.webp", category: "ritratti", displayName: "Lost", title: "Lost", description: "", alt: "Lost", signatureColor: "white" },
   { src: "https://res.cloudinary.com/mzvooisd/image/upload/v1786316789/9F3A3195_2.webp", category: "ritratti", displayName: "Wonder", title: "Wonder", description: "", alt: "Wonder", signatureColor: "white" },
-  { src: "https://res.cloudinary.com/mzvooisd/image/upload/v1790157945/9F3A4634-3.webp", category: "ritratti", displayName: "Wayfarer", title: "Wayfarer", description: "", alt: "Wayfarer", signatureColor: "white" },
   { src: "https://res.cloudinary.com/mzvooisd/image/upload/v1786316799/9F3A4870_edited_B_W.webp", category: "ritratti", displayName: "Generazioni - 2", title: "Generazioni - 2", description: "", alt: "Generazioni - 2", signatureColor: "white" },
   { src: "https://res.cloudinary.com/mzvooisd/image/upload/v1791181356/9F3A5045.webp", category: "ritratti", displayName: "Generazioni - 4", title: "Generazioni - 4", description: "", alt: "Generazioni - 4", signatureColor: "white" },
   { src: "https://res.cloudinary.com/mzvooisd/image/upload/v1786316820/9F3A6650_edited.webp", category: "ritratti", displayName: "In Love", title: "In Love", description: "", alt: "In Love", signatureColor: "white" },
@@ -303,6 +302,7 @@ const PHOTOS = [
   { src: "https://res.cloudinary.com/mzvooisd/image/upload/v1786316879/IMG_20260718_210019_798.webp", category: "ritratti", displayName: "English Man", title: "English Man", description: "", alt: "English Man", signatureColor: "black" },
   { src: "https://res.cloudinary.com/mzvooisd/image/upload/v1797408480/Looking_Up.webp", category: "ritratti", displayName: "Looking Up", title: "Looking Up", description: "", alt: "Looking Up", signatureColor: "white" },
   { src: "https://res.cloudinary.com/mzvooisd/image/upload/v1797256959/Surprise_Shot.webp", category: "ritratti", displayName: "Surprise Shot", title: "Surprise Shot", description: "", alt: "Surprise Shot", signatureColor: "black" },
+  { src: "https://res.cloudinary.com/mzvooisd/image/upload/v1797408965/Wayfarer.webp", category: "ritratti", displayName: "Wayfarer", title: "Wayfarer", description: "", alt: "Wayfarer", signatureColor: "white" },
   { src: "https://res.cloudinary.com/mzvooisd/image/upload/v1786316894/9F3A0058.webp", category: "automotive", displayName: "RaduniEclipse Carnival meet 2026 - 18", title: "RaduniEclipse Carnival meet 2026 - 18", description: "", alt: "RaduniEclipse Carnival meet 2026 - 18", signatureColor: "white" },
   { src: "https://res.cloudinary.com/mzvooisd/image/upload/v1786316886/9F3A0100.webp", category: "automotive", displayName: "RaduniEclipse Carnival meet 2026 - 21", title: "RaduniEclipse Carnival meet 2026 - 21", description: "", alt: "RaduniEclipse Carnival meet 2026 - 21", signatureColor: "white" },
   { src: "https://res.cloudinary.com/mzvooisd/image/upload/v1786316888/9F3A0102.webp", category: "automotive", displayName: "RaduniEclipse Carnival meet 2026 - 20", title: "RaduniEclipse Carnival meet 2026 - 20", description: "", alt: "RaduniEclipse Carnival meet 2026 - 20", signatureColor: "white" },
