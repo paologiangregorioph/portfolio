@@ -2,7 +2,7 @@
   ============================================================
   ELENCO FOTO — GENERATO AUTOMATICAMENTE DA CLOUDINARY, NON MODIFICARE A MANO
   ============================================================
-  Generato il: 15/12/2026, 11:18:37
+  Generato il: 16/12/2026, 09:09:32
   Analisi firma: 2
   ============================================================
 */
@@ -301,6 +301,7 @@ const PHOTOS = [
   { src: "https://res.cloudinary.com/mzvooisd/image/upload/v1786316878/IMG_20251231_172823_444.webp", category: "ritratti", displayName: "Adventure", title: "Adventure", description: "", alt: "Adventure", signatureColor: "white" },
   { src: "https://res.cloudinary.com/mzvooisd/image/upload/v1786316878/IMG_20260123_201110_937.webp", category: "ritratti", displayName: "Locked", title: "Locked", description: "", alt: "Locked", signatureColor: "white" },
   { src: "https://res.cloudinary.com/mzvooisd/image/upload/v1786316879/IMG_20260718_210019_798.webp", category: "ritratti", displayName: "English Man", title: "English Man", description: "", alt: "English Man", signatureColor: "black" },
+  { src: "https://res.cloudinary.com/mzvooisd/image/upload/v1797408480/Looking_Up.webp", category: "ritratti", displayName: "Looking Up", title: "Looking Up", description: "", alt: "Looking Up", signatureColor: "white" },
   { src: "https://res.cloudinary.com/mzvooisd/image/upload/v1797256959/Surprise_Shot.webp", category: "ritratti", displayName: "Surprise Shot", title: "Surprise Shot", description: "", alt: "Surprise Shot", signatureColor: "black" },
   { src: "https://res.cloudinary.com/mzvooisd/image/upload/v1786316894/9F3A0058.webp", category: "automotive", displayName: "RaduniEclipse Carnival meet 2026 - 18", title: "RaduniEclipse Carnival meet 2026 - 18", description: "", alt: "RaduniEclipse Carnival meet 2026 - 18", signatureColor: "white" },
   { src: "https://res.cloudinary.com/mzvooisd/image/upload/v1786316886/9F3A0100.webp", category: "automotive", displayName: "RaduniEclipse Carnival meet 2026 - 21", title: "RaduniEclipse Carnival meet 2026 - 21", description: "", alt: "RaduniEclipse Carnival meet 2026 - 21", signatureColor: "white" },
