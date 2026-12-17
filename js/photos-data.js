@@ -2,7 +2,7 @@
   ============================================================
   ELENCO FOTO — GENERATO AUTOMATICAMENTE DA CLOUDINARY, NON MODIFICARE A MANO
   ============================================================
-  Generato il: 17/12/2026, 09:13:52
+  Generato il: 17/12/2026, 09:16:35
   Analisi firma: 2
   ============================================================
 */
@@ -305,7 +305,7 @@ const PHOTOS = [
   { src: "https://res.cloudinary.com/mzvooisd/image/upload/v1797408480/Looking_Up.webp", category: "ritratti", displayName: "Looking Up", title: "Looking Up", description: "", alt: "Looking Up", signatureColor: "white" },
   { src: "https://res.cloudinary.com/mzvooisd/image/upload/v1797495169/Silhouette.webp", category: "ritratti", displayName: "Silhouette", title: "Silhouette", description: "", alt: "Silhouette", signatureColor: "white" },
   { src: "https://res.cloudinary.com/mzvooisd/image/upload/v1797256959/Surprise_Shot.webp", category: "ritratti", displayName: "Surprise Shot", title: "Surprise Shot", description: "", alt: "Surprise Shot", signatureColor: "black" },
-  { src: "https://res.cloudinary.com/mzvooisd/image/upload/v1797495170/Trough_the_Glass.webp", category: "ritratti", displayName: "Trough_the_Glass", title: "Trough_the_Glass", description: "", alt: "Trough_the_Glass", signatureColor: "white" },
+  { src: "https://res.cloudinary.com/mzvooisd/image/upload/v1797495170/Trough_the_Glass.webp", category: "ritratti", displayName: "Trough the Glass", title: "Trough the Glass", description: "", alt: "Trough the Glass", signatureColor: "white" },
   { src: "https://res.cloudinary.com/mzvooisd/image/upload/v1797408965/Wayfarer.webp", category: "ritratti", displayName: "Wayfarer", title: "Wayfarer", description: "", alt: "Wayfarer", signatureColor: "white" },
   { src: "https://res.cloudinary.com/mzvooisd/image/upload/v1786316894/9F3A0058.webp", category: "automotive", displayName: "RaduniEclipse Carnival meet 2026 - 18", title: "RaduniEclipse Carnival meet 2026 - 18", description: "", alt: "RaduniEclipse Carnival meet 2026 - 18", signatureColor: "white" },
   { src: "https://res.cloudinary.com/mzvooisd/image/upload/v1786316886/9F3A0100.webp", category: "automotive", displayName: "RaduniEclipse Carnival meet 2026 - 21", title: "RaduniEclipse Carnival meet 2026 - 21", description: "", alt: "RaduniEclipse Carnival meet 2026 - 21", signatureColor: "white" },
