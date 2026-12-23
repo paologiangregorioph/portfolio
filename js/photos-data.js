@@ -2,7 +2,7 @@
   ============================================================
   ELENCO FOTO — GENERATO AUTOMATICAMENTE DA CLOUDINARY, NON MODIFICARE A MANO
   ============================================================
-  Generato il: 21/12/2026, 22:41:49
+  Generato il: 23/12/2026, 15:15:17
   Analisi firma: 2
   ============================================================
 */
@@ -42,6 +42,8 @@ const PHOTOS = [
   { src: "https://res.cloudinary.com/mzvooisd/image/upload/v1786316962/9F3A6642.webp", category: "eventi-musicali", displayName: "AcquiRock 2026 - 4", title: "AcquiRock 2026 - 4", description: "", alt: "AcquiRock 2026 - 4", signatureColor: "white" },
   { src: "https://res.cloudinary.com/mzvooisd/image/upload/v1786316964/9F3A6998.webp", category: "eventi-musicali", displayName: "AcquiRock 2026 - 2", title: "AcquiRock 2026 - 2", description: "", alt: "AcquiRock 2026 - 2", signatureColor: "white" },
   { src: "https://res.cloudinary.com/mzvooisd/image/upload/v1786316965/9F3A7223.webp", category: "eventi-musicali", displayName: "AcquiRock 2026 - 1", title: "AcquiRock 2026 - 1", description: "", alt: "AcquiRock 2026 - 1", signatureColor: "white" },
+  { src: "https://res.cloudinary.com/mzvooisd/image/upload/v1798035090/9F3A7307.webp", category: "eventi-musicali", displayName: "AcquiRock 2026 - 16", title: "AcquiRock 2026 - 16", description: "", alt: "AcquiRock 2026 - 16", signatureColor: "white" },
+  { src: "https://res.cloudinary.com/mzvooisd/image/upload/v1798035085/9F3A7329.webp", category: "eventi-musicali", displayName: "AcquiRock 2026 - 17", title: "AcquiRock 2026 - 17", description: "", alt: "AcquiRock 2026 - 17", signatureColor: "white" },
   { src: "https://res.cloudinary.com/mzvooisd/image/upload/v1786316969/9F3A7717.webp", category: "eventi-musicali", displayName: "SharyBand, Acqui Terme 2026 - 12", title: "SharyBand, Acqui Terme 2026 - 12", description: "", alt: "SharyBand, Acqui Terme 2026 - 12", signatureColor: "white" },
   { src: "https://res.cloudinary.com/mzvooisd/image/upload/v1786316970/9F3A7845.webp", category: "eventi-musicali", displayName: "SharyBand, Acqui Terme 2026 - 11", title: "SharyBand, Acqui Terme 2026 - 11", description: "", alt: "SharyBand, Acqui Terme 2026 - 11", signatureColor: "white" },
   { src: "https://res.cloudinary.com/mzvooisd/image/upload/v1786316967/9F3A7941.webp", category: "eventi-musicali", displayName: "SharyBand, Acqui Terme 2026 - 15", title: "SharyBand, Acqui Terme 2026 - 15", description: "", alt: "SharyBand, Acqui Terme 2026 - 15", signatureColor: "white" },
